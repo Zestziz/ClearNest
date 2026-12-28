@@ -9,12 +9,12 @@
     <ImplicitUsings>enable</ImplicitUsings>
     <RootNamespace>ClearNest</RootNamespace>
     <AssemblyName>ClearNest</AssemblyName>
-    <Version>0.1.7</Version>
+    <Version>0.1.8</Version>
     <Product>ClearNest</Product>
-    <Company>krezio</Company>
-    <Authors>krezio</Authors>
+    <Company>Zestziz</Company>
+    <Authors>Zestziz</Authors>
     <Description>Find out what's filling up your PC and free up space safely.</Description>
-    <Copyright>© 2026 krezio</Copyright>
+    <Copyright>© 2026 Zestziz; Roomy portions © 2026 krezio</Copyright>
     <ApplicationManifest>app.manifest</ApplicationManifest>
     <SatelliteResourceLanguages>en;ru;zh-Hans</SatelliteResourceLanguages>
     <!-- WPF owns DPI awareness; Windows Forms is only used for the tray icon. -->

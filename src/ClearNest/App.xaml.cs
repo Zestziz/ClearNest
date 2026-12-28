@@ -33,7 +33,7 @@ public partial class App : Application
     async Task StartAsync(string[] args)
     {
 #if DEBUG
-        if (Environment.GetEnvironmentVariable("ROOMY_TEST_CRASH") == "startup") throw new InvalidOperationException("Test startup crash");
+        if (Environment.GetEnvironmentVariable("CLEARNEST_TEST_CRASH") == "startup") throw new InvalidOperationException("Test startup crash");
 #endif
         if (args.Contains("--uninstall"))
         {

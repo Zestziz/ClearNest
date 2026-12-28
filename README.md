@@ -34,7 +34,7 @@ dotnet run --project src/ClearNest -- --demo
 
 ## Project notes
 
-ClearNest is based on [Roomy by krezio](https://github.com/krezio/roomy), distributed under the MIT License. The original license notice is included in [LICENSE](LICENSE).
+ClearNest is an evolving project that includes code derived from [Roomy by krezio](https://github.com/krezio/roomy). ClearNest-authored changes are copyright © 2026 Zestziz and licensed under MIT. The original Roomy MIT notice is preserved in [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md).
 
 The app is a Windows WPF project. Main screens live in `src/ClearNest/MainWindow.xaml`; shared colors and controls live in `src/ClearNest/Themes/Styles.xaml`.
 
