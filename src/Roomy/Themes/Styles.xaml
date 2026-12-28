@@ -3,28 +3,28 @@
                     xmlns:c="clr-namespace:Roomy.Controls">
 
     <!-- ============ palette: paper, ink and a restrained botanical green ============ -->
-    <SolidColorBrush x:Key="BgBrush" Color="#F4F6F1" />
+    <SolidColorBrush x:Key="BgBrush" Color="#F6F7F2" />
     <SolidColorBrush x:Key="SurfaceBrush" Color="#FFFFFF" />
-    <SolidColorBrush x:Key="Surface2Brush" Color="#EDF1EB" />
-    <SolidColorBrush x:Key="HoverBrush" Color="#E4EBE3" />
-    <SolidColorBrush x:Key="LineBrush" Color="#DDE4DB" />
+    <SolidColorBrush x:Key="Surface2Brush" Color="#EFF1EB" />
+    <SolidColorBrush x:Key="HoverBrush" Color="#E5EAE3" />
+    <SolidColorBrush x:Key="LineBrush" Color="#DCE2D9" />
     <SolidColorBrush x:Key="TextBrush" Color="#202B24" />
     <SolidColorBrush x:Key="MutedBrush" Color="#66736A" />
     <SolidColorBrush x:Key="FaintBrush" Color="#879188" />
     <SolidColorBrush x:Key="InkBrush" Color="#FFFFFF" />
 
-    <SolidColorBrush x:Key="AccentBrush" Color="#2F7652" />
+    <SolidColorBrush x:Key="AccentBrush" Color="#2D6849" />
     <SolidColorBrush x:Key="Accent2Brush" Color="#B9CDBD" />
     <SolidColorBrush x:Key="WarnBrush" Color="#98702E" />
     <SolidColorBrush x:Key="DangerBrush" Color="#B64D4D" />
 
-    <SolidColorBrush x:Key="AccentSoftBrush" Color="#E7F0E9" />
+    <SolidColorBrush x:Key="AccentSoftBrush" Color="#E8EFE8" />
     <SolidColorBrush x:Key="WarnSoftBrush" Color="#F5EFDF" />
     <SolidColorBrush x:Key="DangerSoftBrush" Color="#F7E8E6" />
     <SolidColorBrush x:Key="MutedSoftBrush" Color="#EEF1ED" />
 
     <!-- "Gradient" keys kept for compatibility; the look is flat now -->
-    <SolidColorBrush x:Key="AccentGradient" Color="#2F7652" />
+    <SolidColorBrush x:Key="AccentGradient" Color="#2D6849" />
     <SolidColorBrush x:Key="WarnGradient" Color="#B88A42" />
     <SolidColorBrush x:Key="DangerGradient" Color="#B64D4D" />
 
@@ -40,7 +40,7 @@
         <Setter Property="Background" Value="{StaticResource SurfaceBrush}" />
         <Setter Property="BorderBrush" Value="{StaticResource LineBrush}" />
         <Setter Property="BorderThickness" Value="1" />
-        <Setter Property="CornerRadius" Value="14" />
+        <Setter Property="CornerRadius" Value="12" />
     </Style>
 
     <Style x:Key="Icon" TargetType="TextBlock">
@@ -377,7 +377,7 @@
         </Setter>
     </Style>
 
-    <!-- Right-click menus, matching the dark theme -->
+    <!-- Right-click menus, matching the light theme -->
     <Style TargetType="ContextMenu">
         <Setter Property="SnapsToDevicePixels" Value="True" />
         <Setter Property="HasDropShadow" Value="True" />
