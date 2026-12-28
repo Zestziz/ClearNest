@@ -17,13 +17,13 @@ A calmer way to see what is using your Windows storage, review cleanup candidate
 Requires Windows 10 version 2004 or later and the .NET 10 SDK.
 
 ```powershell
-dotnet run --project src/Roomy
+dotnet run --project src/ClearNest
 ```
 
 For made-up demo data that does not inspect or modify files on your PC:
 
 ```powershell
-dotnet run --project src/Roomy -- --demo
+dotnet run --project src/ClearNest -- --demo
 ```
 
 ## Screens
@@ -36,6 +36,6 @@ dotnet run --project src/Roomy -- --demo
 
 ClearNest is based on [Roomy by krezio](https://github.com/krezio/roomy), distributed under the MIT License. The original license notice is included in [LICENSE](LICENSE).
 
-The app is a Windows WPF project. Main screens live in `src/Roomy/MainWindow.xaml`; shared colors and controls live in `src/Roomy/Themes/Styles.xaml`.
+The app is a Windows WPF project. Main screens live in `src/ClearNest/MainWindow.xaml`; shared colors and controls live in `src/ClearNest/Themes/Styles.xaml`.
 
 Screenshots use the built-in demo data.
